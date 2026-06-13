@@ -1,0 +1,42 @@
+{
+  "_说明": "大纲生成完成后，AI 需逐条对照此清单自检。全部通过后方可进入写作阶段。",
+  "checks": {
+    "结构完整性": [
+      {"id": "S01", "check": "选定了结构模型（A/B/C）", "required": true},
+      {"id": "S02", "check": "节数在8-12节之间", "required": true},
+      {"id": "S03", "check": "字数分配合理，高潮+结尾占比不小于20%", "required": true},
+      {"id": "S04", "check": "每节都有明确的主要事件和悬念钩子", "required": true},
+      {"id": "S05", "check": "每节的「主要事件」达到了「谁做了什么，产生了什么结果」的粒度", "required": true}
+    ],
+    "素材引用": [
+      {"id": "M01", "check": "核心禁忌引用了至少一张精选素材卡（MC编号）", "required": true},
+      {"id": "M02", "check": "触发环境在大纲中有对应场景", "required": true},
+      {"id": "M03", "check": "因果链（轻微→中等→严重）在大纲中有分节体现", "required": true},
+      {"id": "M04", "check": "解法/无解在结局中有明确安排", "required": true}
+    ],
+    "人物配置": [
+      {"id": "C01", "check": "主角有至少一项主动行为（不是纯被动受害）", "required": true},
+      {"id": "C02", "check": "至少有一个信息提供者角色（老人/知情者/前人遗物）", "required": true},
+      {"id": "C03", "check": "如果设了解法者，其出场在前期有铺垫", "required": false}
+    ],
+    "恐怖递进": [
+      {"id": "H01", "check": "恐怖从轻微到严重逐节递增，没有倒挂", "required": true},
+      {"id": "H02", "check": "每节至少有一个恐怖元素", "required": true},
+      {"id": "H03", "check": "高潮前至少有一节喘息/信息整理空间", "required": false},
+      {"id": "H04", "check": "最高潮不在最后一节（最后一节是余韵）", "required": true}
+    ],
+    "平台安全": [
+      {"id": "P01", "check": "开篇前三段确立了「民间传说」叙述框架", "required": true},
+      {"id": "P02", "check": "超自然事件保留了自然解释的可能性", "required": true},
+      {"id": "P03", "check": "不涉及真实政治/历史人物", "required": true},
+      {"id": "P04", "check": "无详细血腥暴力描写", "required": true},
+      {"id": "P05", "check": "无宗教攻击内容", "required": true},
+      {"id": "P06", "check": "无美化犯罪/自杀", "required": true}
+    ],
+    "伏笔管理": [
+      {"id": "F01", "check": "至少3条伏笔", "required": true},
+      {"id": "F02", "check": "每条伏笔都有明确的揭示节号", "required": true},
+      {"id": "F03", "check": "伏笔分布不过于集中（至少跨3节）", "required": false}
+    ]
+  }
+}
